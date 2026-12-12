@@ -3,7 +3,7 @@ name: mcte-juiceshop-test
 hosts:
   - name: juiceshop
     base_box:
-      image: Ubuntu-JuiceShop-Application
+      image: Ubuntu-JuiceShop-Application-v1.1
       mgmt_user: ubuntu
     flavor: mcte.database
 
